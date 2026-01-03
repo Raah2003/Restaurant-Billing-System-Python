@@ -1,0 +1,11 @@
+Customer Name : Rahul, Mobile No. : 9074864185, Order Time : 03-01-2026 22:03:48Butter Roti x 4 = Rs 80
+Paneer Butter Masala x 2 = Rs 440
+Total Bill: Rs 520
+----------------------------------------
+Customer Name : t, Mobile No. : 65, Order Time : 03-01-2026 22:06:23Tea x 1 = Rs 20
+Total Bill: Rs 20
+----------------------------------------
+Customer Name : r, Mobile No. : 5, Order Time : 03-01-2026 22:07:03Tea x 1 = Rs 20
+Total Bill: Rs 20
+----------------------------------------
+SITA RAM
